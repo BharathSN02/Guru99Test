@@ -30,10 +30,8 @@ public class Add_BillingTest extends BaseTest {
 
 	        wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//h3")));
 
-	        // Capture Customer ID
 	        TestData.customerId = wait.until(
-	        	    ExpectedConditions.visibilityOfElementLocated(By.tagName("h3"))
-	        	).getText();
+	        	    ExpectedConditions.visibilityOfElementLocated(By.tagName("h3"))).getText();
 
 	        	System.out.println("Customer ID: " + TestData.customerId);
 
