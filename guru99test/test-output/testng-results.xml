@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-09T18:10:46 IST" name="Suite" finished-at="2026-04-09T18:11:17 IST" duration-ms="31402">
+    <groups>
+    </groups>
+    <test started-at="2026-04-09T18:10:46 IST" name="Test" finished-at="2026-04-09T18:11:17 IST" duration-ms="31402">
+      <class name="test.Add_BillingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Add_BillingTest@1af2d44a]" started-at="2026-04-09T18:10:46 IST" name="setup" finished-at="2026-04-09T18:10:53 IST" duration-ms="7131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAddCustomer()[pri:1, instance:test.Add_BillingTest@1af2d44a]" started-at="2026-04-09T18:10:53 IST" name="testAddCustomer" finished-at="2026-04-09T18:11:07 IST" duration-ms="14312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddCustomer -->
+        <test-method signature="testAddTariffPlan()[pri:2, instance:test.Add_BillingTest@1af2d44a]" started-at="2026-04-09T18:11:07 IST" name="testAddTariffPlan" finished-at="2026-04-09T18:11:10 IST" duration-ms="2282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddTariffPlan -->
+        <test-method signature="addTariffPlanToCustomer()[pri:3, instance:test.Add_BillingTest@1af2d44a]" started-at="2026-04-09T18:11:10 IST" name="addTariffPlanToCustomer" finished-at="2026-04-09T18:11:16 IST" duration-ms="6434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addTariffPlanToCustomer -->
+        <test-method signature="billingTest()[pri:4, instance:test.Add_BillingTest@1af2d44a]" started-at="2026-04-09T18:11:16 IST" name="billingTest" finished-at="2026-04-09T18:11:17 IST" duration-ms="959" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- billingTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.Add_BillingTest@1af2d44a]" started-at="2026-04-09T18:11:17 IST" name="tearDown" finished-at="2026-04-09T18:11:17 IST" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.Add_BillingTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
